@@ -24,7 +24,7 @@
 
 ---
 
-## <img src="https://img.shields.io/badge/01-ABOUT_ME-9D4EDD?style=for-the-badge&labelColor=090014"/>
+<img src="https://img.shields.io/badge/01-ABOUT_ME-9D4EDD?style=for-the-badge&labelColor=090014"/>
 
 <div align="center">
 
@@ -55,6 +55,9 @@ My interests lie at the intersection of cybersecurity, software development and 
 </div>
 
 ---
+<p align="center">
+  <img src="https://raw.githubusercontent.com/itsanlinhere/itsanlinhere/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+</p>
 
 <img src="https://img.shields.io/badge/02-TECH_ARSENAL-7B2CBF?style=for-the-badge&labelColor=090014"/>
 
