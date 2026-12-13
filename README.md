@@ -56,7 +56,7 @@ My interests lie at the intersection of cybersecurity, software development and 
 
 ---
 
-## <img src="https://img.shields.io/badge/02-TECH_ARSENAL-7B2CBF?style=for-the-badge&labelColor=090014"/>
+<img src="https://img.shields.io/badge/02-TECH_ARSENAL-7B2CBF?style=for-the-badge&labelColor=090014"/>
 
 ### 💻 Programming Languages
 
@@ -65,4 +65,4 @@ My interests lie at the intersection of cybersecurity, software development and 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
