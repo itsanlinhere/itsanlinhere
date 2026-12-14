@@ -1,5 +1,3 @@
-<!-- ================= HEADER ================= -->
-
 <div align="center">
 
 <div align="center">
